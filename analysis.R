@@ -42,3 +42,14 @@ fig1 <- ggplot(sales, aes(x = period, y = Revenue)) +
   theme_classic(base_size = 12)
 ggsave("fig1_boxplot_revenue.png", fig1, width = 7, height = 4.5, dpi = 300)
 
+fig2 <- ggplot(sales, aes(x = Revenue)) +
+  geom_histogram(binwidth = 1000, boundary = 0, fill = "grey75", colour = "black") +
+  facet_wrap(~ period, ncol = 1, scales = "free_y") +
+  labs(
+    title = "Distribution of daily revenue",
+    x = "Revenue per day",
+    y = "Seller-days"
+  ) +
+  theme_classic(base_size = 12)
+ggsave("fig2_histogram_revenue.png", fig2, width = 7, height = 5, dpi = 300)
+
