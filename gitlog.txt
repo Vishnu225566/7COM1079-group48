@@ -1,0 +1,10 @@
+51b5dae | Harika Kalam | 2026-12-13 | Add project summary to README
+fd16193 | Madhuri Kamsamsetty | 2026-12-13 | Add Rscript.log and figures
+a707966 | Nithin Bejjanki | 2026-12-13 | Add yearly check and decision
+2da7c33 | Madhan Salupala | 2026-12-13 | Add Welch t-test
+5a89012 | Harika Kalam | 2026-12-13 | Add histogram of daily revenue
+2c6cea0 | Madhuri Kamsamsetty | 2026-12-13 | Add boxplot of daily revenue
+8634e1c | Nithin Bejjanki | 2026-12-13 | Add December and other months groups
+7282c46 | Madhan Salupala | 2026-12-13 | Read data and run basic checks
+6c1a70a | Vishnuvardhan Peddi Reddy | 2026-12-13 | Add dataset ds063
+fa13b6c | Vishnuvardhan Peddi Reddy | 2026-12-13 | Initial commit
