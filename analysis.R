@@ -56,3 +56,14 @@ ggsave("fig2_histogram_revenue.png", fig2, width = 7, height = 5, dpi = 300)
 welch <- t.test(Revenue ~ period, data = sales, var.equal = FALSE)
 print(welch)
 
+by_year <- sales |>
+  group_by(year = year(Date), period) |>
+  summarise(mean_revenue = round(mean(Revenue)), .groups = "drop") |>
+  pivot_wider(names_from = period, values_from = mean_revenue)
+print(by_year)
+
+if (welch$p.value < 0.05) {
+  cat("\nDecision: p < 0.05, so H0 is rejected.\n")
+} else {
+  cat("\nDecision: p >= 0.05, so H0 is not rejected.\n")
+}
