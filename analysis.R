@@ -30,3 +30,15 @@ monthly <- sales |>
   summarise(mean_revenue = round(mean(Revenue)))
 print(monthly, n = 12)
 
+fig1 <- ggplot(sales, aes(x = period, y = Revenue)) +
+  geom_boxplot(fill = "grey85", colour = "black", outlier.alpha = 0.15, width = 0.5) +
+  stat_summary(fun = mean, geom = "point", shape = 23, size = 3, fill = "white", colour = "black") +
+  labs(
+    title = "Daily revenue per salesperson",
+    subtitle = "Diamond marks the mean",
+    x = NULL,
+    y = "Revenue per day"
+  ) +
+  theme_classic(base_size = 12)
+ggsave("fig1_boxplot_revenue.png", fig1, width = 7, height = 4.5, dpi = 300)
+
