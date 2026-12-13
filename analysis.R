@@ -53,3 +53,6 @@ fig2 <- ggplot(sales, aes(x = Revenue)) +
   theme_classic(base_size = 12)
 ggsave("fig2_histogram_revenue.png", fig2, width = 7, height = 5, dpi = 300)
 
+welch <- t.test(Revenue ~ period, data = sales, var.equal = FALSE)
+print(welch)
+
